@@ -16,3 +16,9 @@ button{
     background-color: green;
     color: tan;
 }
+
+#answer{
+    height: 20px;
+    width: 20px;
+    color: black;
+}

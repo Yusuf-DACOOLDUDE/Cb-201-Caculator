@@ -1,8 +1,69 @@
 function add(){
-    console.log(document.getElementById("num1").value)
-    console.log(document.getElementById("num2").value)
+    const firstnumber = Number(document.getElementById("num1").value)
+    const secondnumber = Number(document.getElementById("num2").value)
+
+    const sum = (firstnumber + secondnumber)
+    console.log(sum)
+
+    const answerDiv = document.getElementById("answer")
+    answerDiv.textContent = sum
 }
-const sum=(num1 + num2)
-console.log(sum)
 
+function clearjawn(){
+    const firstnumber = document.getElementById("num1").value = " "
+    const secondnumber = document.getElementById("num2").value = " "
+    const answerDiv = document.getElementById("answer").textContent = " "
+}
 
+function subtract(){
+    const firstnumber = Number(document.getElementById("num1").value)
+    const secondnumber = Number(document.getElementById("num2").value)
+
+    const sum = (firstnumber - secondnumber)
+    console.log(sum)
+
+    const answerDiv = document.getElementById("answer")
+    answerDiv.textContent = sum
+}
+
+function multiply(){
+    const firstnumber = Number(document.getElementById("num1").value)
+    const secondnumber = Number(document.getElementById("num2").value)
+
+    const sum = (firstnumber * secondnumber)
+    console.log(sum)
+
+    const answerDiv = document.getElementById("answer")
+    answerDiv.textContent = sum
+}
+
+function divide(){
+    const firstnumber = Number(document.getElementById("num1").value)
+    const secondnumber = Number(document.getElementById("num2").value)
+
+    const sum = (firstnumber / secondnumber)
+    console.log(sum)
+
+    const answerDiv = document.getElementById("answer")
+    answerDiv.textContent = sum
+}
+
+function square(){
+    const firstnumber = Number(document.getElementById("num1").value)
+
+    const sum = (firstnumber * firstnumber)
+    console.log(sum)
+
+    const answerDiv = document.getElementById("answer")
+    answerDiv.textContent = sum
+}
+
+function sqrt(){
+    const firstnumber = Number(document.getElementById("num1").value)
+
+    const sum = Math.sqrt(firstnumber)
+    console.log(sum)
+
+    const answerDiv = document.getElementById("answer")
+    answerDiv.textContent = sum
+}   
